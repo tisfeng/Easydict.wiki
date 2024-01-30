@@ -1,6 +1,6 @@
 The following are a list of frequently asked questions.
 
-Also available in 简体中文
+Also available in [[简体中文|常见问题]]
 
 ---
 
