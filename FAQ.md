@@ -11,7 +11,7 @@ Also available in [[简体中文|常见问题]]
 - [Why does Easydict asks for my screen recording and accessibility permissions](#why-does-easydict-asks-for-my-screen-recording-and-accessibility-permissions)
 - [What do I do when select text sometimes fails to work in some browsers](#what-do-i-do-when-select-text-sometimes-fails-to-work-in-some-browsers)
 - [Why am I experiencing odd behaviors under some websites](#why-am-i-experiencing-odd-behaviors-under-some-websites)
-
+- [What should I do if macOS prompts me to grant Easydict access when I already granted it](#what-should-i-do-if-macos-prompts-me-to-grant-easydict-access-when-i-already-granted-it)
 ---
 
 ### Why does text selection fails to function in certain apps
@@ -38,3 +38,7 @@ Under some browser, you need to enable `Allow JavaScripts from Apple Events` so 
 ### Why am I experiencing odd behaviors under some websites
 
 Please make sure you enabled `Force select text` in Easydict and `Allow JavaScripts from Apple Events` in your browser. Note that certain websites seems to have unexpected behaviors due to their settings.
+
+### What should I do if macOS prompts me to grant Easydict access when I already granted it
+
+This may be caused by various reasons, you can try to go `System Settings` -> `Privacy abd Security` -> `Accessibility/Screen Recording` -> Remove Easydict from the list, and then re-add it
