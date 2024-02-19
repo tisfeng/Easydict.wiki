@@ -46,8 +46,8 @@ We currently do not have a good solution to this problem. If you have one, pleas
 
 Due to the strict permission management of the macOS platform, some features must enable the corresponding permissions to be used normally. Specifically:
 
-Easydict needs to enable `Accessibility` permissions to get the text currently selected by the user;
-Easydict needs to enable `Screen Recording` permissions to use the screenshot translation feature.
+- Easydict needs to enable `Accessibility` permissions to get the text currently selected by the user;
+- Easydict needs to enable `Screen Recording` permissions to use the screenshot translation feature.
 
 Easydict is open source software. If you have any concerns about privacy, you can check the code.
 
