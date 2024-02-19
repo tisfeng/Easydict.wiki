@@ -40,6 +40,8 @@ This may be caused by enabling the `Disable Beep for Empty Copy` option. The imp
 
 However, in some scenarios, this detection judgment may not be accurate, so even if the user is playing music, it may still cause the music to be briefly muted.
 
+We currently do not have a good solution to this problem. If you have one, please feel free to submit a PR.
+
 ## Why do word selection and OCR need to enable system-related permissions?
 
 Due to the strict permission management of the macOS platform, some features must enable the corresponding permissions to be used normally. Specifically:
