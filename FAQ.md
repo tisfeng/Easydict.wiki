@@ -75,9 +75,6 @@ For Safari users, it is strongly recommended to enable this option, because Safa
 
 The screenshot translation is similar: "Settings" -> "Privacy and Security" -> "Screen and System Recording".
 
-> [!NOTE]
-> There is a small chance that this problem will occur several times, this may be a system bug, each time it occurs, follow this procedure to fix it.
-
 <img width="751" alt="image" src="https://github.com/tisfeng/Easydict/assets/25194972/cd3961a9-8baf-42de-97fc-6acc3cb30b03">
 
 2. If method 1 is invalid, you can try to use the command in the terminal to reset Easydict's permissions:
