@@ -79,6 +79,8 @@ For Safari users, it is strongly recommended to enable this option, because Safa
 
 ```shell
 tccutil reset Accessibility com.izual.Easydict
+
+tccutil reset ScreenCapture com.izual.Easydict
 ```
 
 Then restart the computer, restart Easydict authorization.
