@@ -71,7 +71,9 @@ For Safari users, it is strongly recommended to enable this option, because Safa
 
 ## Why does macOS still pop up asking for permissions even though I have given Easydict the Accessibility/Screen Recording permissions?
 
-1. Please go to `Settings` -> `Privacy & Security` -> `Accessibility` -> click `-` to remove Easydict from the list and then re-add it.
+1. Please go to "Settings" -> "Privacy and Security" -> "Accessibility" -> click "-" to remove Easydict from the list and then add it back again (⚠️ note that it should be removed, not just turned off and on again!).
+
+The screenshot translation is similar: "Settings" -> "Privacy and Security" -> "Screen and System Recording".
 
 <img width="751" alt="image" src="https://github.com/tisfeng/Easydict/assets/25194972/cd3961a9-8baf-42de-97fc-6acc3cb30b03">
 
