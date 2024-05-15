@@ -4,9 +4,7 @@ The following are a list of frequently asked questions.
 
 - [Why is the text empty when I select words in some applications?](#why-is-the-text-empty-when-i-select-words-in-some-applications)
 - [Why can't I use mouse hover to select words in some applications?](#why-cant-i-use-mouse-hover-to-select-words-in-some-applications)
-- [Why is there a beep when the selected word is empty (such as dragging in a blank area) in some applications?](#why-is-there-a-beep-when-the-selected-word-is-empty-such-as-dragging-in-a-blank-area-in-some-applications)
 - [Why does the edit button in the upper right corner flicker when selecting words in some applications?](#why-does-the-edit-button-in-the-upper-right-corner-flicker-when-selecting-words-in-some-applications)
-- [Why might selecting an empty word interrupt the music currently playing?](#why-might-selecting-an-empty-word-interrupt-the-music-currently-playing)
 - [Why do word selection and OCR need to enable system-related permissions?](#why-do-word-selection-and-ocr-need-to-enable-system-related-permissions)
 - [Why can't I select words on some web pages in the browser?](#why-cant-i-select-words-on-some-web-pages-in-the-browser)
 - [Why does macOS still pop up asking for permissions even though I have given Easydict the Accessibility/Screen Recording permissions?](#why-does-macos-still-pop-up-asking-for-permissions-even-though-i-have-given-easydict-the-accessibilityscreen-recording-permissions)
@@ -24,23 +22,9 @@ By default, only applications that support Accessibility can use mouse hover to 
 
 If it still doesn't work, please refer to [Cannot use hover translation in specific applications](https://github.com/tisfeng/Easydict/issues/84) to submit an issue.
 
-## Why is there a beep when the selected word is empty (such as dragging in a blank area) in some applications?
-
-In applications that do not support native Accessibility for word selection, when using `⌘ + C` to force word selection, a system beep may be triggered. This is because some applications do not support empty copy operations.
-
-Enabling the `Disable Beep for Empty Copy` option in the settings can avoid this problem to some extent.
-
 ## Why does the edit button in the upper right corner flicker when selecting words in some applications?
 
 This is a known issue. When Accessibility word selection fails, it will try to simulate the `⌘ + C` shortcut to force word selection. This operation will trigger the [Edit - Copy] action, which will flash in some applications.
-
-## Why might selecting an empty word interrupt the music currently playing?
-
-This may be caused by enabling the `Disable Beep for Empty Copy` option. The implementation principle of this feature is that if it detects that the current device is not playing music, it will briefly mute the system volume.
-
-However, in some scenarios, this detection judgment may not be accurate, so even if the user is playing music, it may still cause the music to be briefly muted.
-
-We currently do not have a good solution to this problem. If you have one, please feel free to submit a PR.
 
 ## Why do word selection and OCR need to enable system-related permissions?
 
